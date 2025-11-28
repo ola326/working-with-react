@@ -1,0 +1,59 @@
+:root{
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#4f46e5;
+  --danger:#ef4444;
+  --shadow: rgba(2,6,23,0.06);
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%;margin:0;font-family:Inter,system-ui,Arial;}
+body{background:var(--bg);color:#0f172a;}
+
+.app{max-width:980px;margin:30px auto;padding:18px}
+.app-header{margin-bottom:18px}
+.app-header h1{margin:0;font-size:24px}
+.subtitle{margin:6px 0 0;color:var(--muted)}
+
+.exercises{display:grid;gap:18px}
+
+/* Generic exercise card */
+.exercise{
+  background:var(--card);
+  padding:14px;
+  border-radius:10px;
+  box-shadow:0 8px 20px var(--shadow);
+}
+.exercise h2{margin:0 0 10px;font-size:18px;color:var(--accent)}
+
+/* ShoppingList */
+.shopping-list{padding-left:18px;margin:0}
+.shopping-list li{padding:6px 0}
+.shopping-list li.bought{text-decoration:line-through;color:var(--muted)}
+
+/* ProductList */
+.product-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.product-list li{display:flex;justify-content:space-between;align-items:center;padding:6px;border-radius:6px}
+.product-price.expensive{color:var(--danger);font-weight:600}
+
+/* MenuCategories */
+.menu-category{margin-bottom:10px}
+.menu-category h3{margin:0 0 6px}
+
+/* BookList */
+.book-list{padding-left:18px}
+
+/* Student groups */
+.student-group{margin-bottom:10px}
+
+/* Message list */
+.no-messages{color:var(--muted);padding:8px}
+
+/* Footer */
+.footer{text-align:center;margin-top:16px;color:var(--muted);font-size:13px}
+
+/* Responsive */
+@media (max-width:720px){
+  .app{padding:12px}
+}
